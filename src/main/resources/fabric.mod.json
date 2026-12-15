@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "taskmasters",
+  "version": "${version}",
+  "name": "Task Masters",
+  "description": "Todos os jogadores dividem um unico corpo e se revezam para cumprir tarefas aleatorias. Inspirado no video 'Minecraft Task Masters' do Dream.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.taskmasters.TaskMastersMod"],
+    "client": ["com.taskmasters.TaskMastersClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
